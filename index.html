@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura IR | AI Automation Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i data-lucide="sparkles"></i>
+                <span>AURA IR</span>
+            </div>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li class="nav-item active" data-view="dashboard">
+                        <i data-lucide="layout-dashboard"></i>
+                        대시보드
+                    </li>
+                    <li class="nav-item" data-view="ai-content">
+                        <i data-lucide="message-square-plus"></i>
+                        AI 콘텐츠 생성
+                    </li>
+                    <li class="nav-item" data-view="market-data">
+                        <i data-lucide="line-chart"></i>
+                        시장/수급 트래킹
+                    </li>
+                    <li class="nav-item" data-view="meeting">
+                        <i data-lucide="mic"></i>
+                        미팅 인텔리전스
+                    </li>
+                    <li class="nav-item" data-view="translation">
+                        <i data-lucide="languages"></i>
+                        AI 번역
+                    </li>
+                </ul>
+            </nav>
+
+            <div style="margin-top: auto;">
+                <div class="glass-card" style="padding: 1rem; border-radius: 16px; font-size: 0.8rem;">
+                    <div style="display: flex; align-items: center; gap: 0.5rem; color: var(--accent-emerald);">
+                        <i data-lucide="shield-check" style="width: 16px;"></i>
+                        <span>Enterprise Mode</span>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Data is encrypted & non-training.</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="main-view">
+            <!-- Content will be injected by main.js -->
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
